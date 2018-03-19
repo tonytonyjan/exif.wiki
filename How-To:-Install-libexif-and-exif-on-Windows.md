@@ -1,6 +1,7 @@
 ## Synopsis
 
 The `exif` gem cannot be installed on Windows without preparations, because it requires `libexif` library and there is no simple way to install `libexif` on Windows. This article gives a step-by-step guide to install `libexif` on Windows properly.
+
 This solution has been tested on Windows 10 x64 and Ruby 2.4.3-2-x64 from [RubyInstaller](http://rubyinstaller.org).
 
 ## Steps
